@@ -60,7 +60,7 @@
           <div class="image-glow"></div>
           <div class="profile-image">
             <div class="placeholder-image">
-              <img src="/profile.png" alt="Hema R" class="profile-img" />
+              <img src="/profile1.jpeg" alt="Hema R" class="profile-img" />
             </div>
           </div>
           <div class="floating-card card-1">
